@@ -1,1 +1,2 @@
-Welcome to the MNIST_DNN wiki!
+# MNIST DNN Wiki Home
+
