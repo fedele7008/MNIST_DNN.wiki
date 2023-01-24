@@ -1,5 +1,5 @@
 ### Wiki Home
-* [Home](#)
+* [Home](https://github.com/fedele7008/MNIST_DNN/wiki)
 * [Contacts](#)
 
 ### Developer Instruction
