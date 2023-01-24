@@ -3,7 +3,7 @@
 * [Contacts](https://github.com/fedele7008/MNIST_DNN/wiki/Contacts)
 
 # **Developer Instruction**
-* [Project Structure](#)
+* [Project Structure](https://github.com/fedele7008/MNIST_DNN/wiki/Project-Structure)
 * [Installation guide for Developers](#)
     * [Prerequisite Installations](#)
     * [Git forks and pull requests](#)
