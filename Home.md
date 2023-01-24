@@ -25,6 +25,8 @@ This wiki is for developers to quickly set up their developing environment, unde
 **If you are curious about how things work in our project** (more of the educational approach),
 please take a look around our **_Project Archives_**. This is where we all post about the coding concepts, brainstorming ideas and study notes.
 
+> If you have any issues about the project, please report it on [issues](https://github.com/fedele7008/MNIST_DNN/issues) tab in GitHub.
+
 # Table of Contents
 ## **Wiki Home**
 * [Home](https://github.com/fedele7008/MNIST_DNN/wiki)
