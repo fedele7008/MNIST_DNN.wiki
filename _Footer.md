@@ -1,1 +1,1 @@
-Primary Author: [John Yoon](mailto:fedelejohn7008@gmail.com) | License: [MIT](https://github.com/fedele7008/MNIST_DNN/blob/main/LICENSE)
+<p align="center">Primary Author: [John Yoon](mailto:fedelejohn7008@gmail.com) | License: [MIT](https://github.com/fedele7008/MNIST_DNN/blob/main/LICENSE)</p>
