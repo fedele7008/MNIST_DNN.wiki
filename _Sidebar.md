@@ -1,10 +1,10 @@
-**Wiki Home**
+# **Wiki Home**
 * [Home](https://github.com/fedele7008/MNIST_DNN/wiki)
 * [Contacts](https://github.com/fedele7008/MNIST_DNN/wiki/Contacts)
 
 ***
 
-**Developer Instruction**
+# **Developer Instruction**
 * [Project Structure](#)
 * [Installation guide for Developers](#)
     * [Prerequisite Installations](#)
@@ -14,7 +14,7 @@
 
 ***
 
-**Project Archive**
+# **Project Archive**
 * [How to set up python packages](#)
 * [Deep Neural Network (MNIST_DNN)](#)
     * [What is Deep Neural Network](#)
