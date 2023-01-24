@@ -1,8 +1,8 @@
 <h1 align="center">
-    <a href="#">
+    <a href="https://github.com/fedele7008/MNIST_DNN/wiki">
       <img src="https://github.com/fedele7008/MNIST_DNN/blob/main/doc/assets/mnist-dnn-media/MNIST_DNN_Banner.png" />
     </a>
-    MNIST DNN - Wiki Home
+    Wiki Home
 </h1>
 
 <p align="center">
