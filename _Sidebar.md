@@ -8,7 +8,7 @@
     * [Prerequisite Installations](https://github.com/fedele7008/MNIST_DNN/wiki/Prerequisite-Installations)
     * [Git forks and pull requests](https://github.com/fedele7008/MNIST_DNN/wiki/Git-Forks-and-Pull-Requests)
     * [Project initial setup](https://github.com/fedele7008/MNIST_DNN/wiki/Project-Initial-Setup)
-* [Distribution guide for Maintainers](#)
+* [Distribution guide for Maintainers](https://github.com/fedele7008/MNIST_DNN/wiki/Distribution-guide-for-Maintainers)
 
 # **Project Archive**
 * [How to set up python packages](https://github.com/fedele7008/MNIST_DNN/wiki/How-to-set-up-Python-Packages)
