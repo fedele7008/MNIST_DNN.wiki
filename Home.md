@@ -14,6 +14,17 @@
 
 This wiki is for developers to quickly set up their developing environment, understand the project structure, and learn the mechanisms of our codes.
 
+**If you are a new developer willing to contribute to the project:**
+1. Read through the [Project Structure](https://github.com/fedele7008/MNIST_DNN/wiki/Project-Structure) first to understand our project.
+2. Read the [Installation guide for Developers](https://github.com/fedele7008/MNIST_DNN/wiki/Installation-guide-for-Developers) for more information about the developing.
+3. Check and Install the prerequisites from [Prerequisite Installations](https://github.com/fedele7008/MNIST_DNN/wiki/Prerequisite-Installations).
+4. Check and follow the instructions in [Git forks and pull requests](https://github.com/fedele7008/MNIST_DNN/wiki/Git-Forks-and-Pull-Requests) (if you are a maintainer, you may skip this step as you have direct access to main branch already).
+5. Carefully follow the all the steps listed on [Project initial setup](https://github.com/fedele7008/MNIST_DNN/wiki/Project-Initial-Setup).
+6. If you are a maintainer, you should also proceed reading [Distribution guide for Maintainers](https://github.com/fedele7008/MNIST_DNN/wiki/Distribution-guide-for-Maintainers) for future distribution.
+
+**If you are curious about how things work in our project** (more of the educational approach),
+please take a look around our **_Project Archives_**. This is where we all post about the coding concepts, brainstorming ideas and study notes.
+
 # Table of Contents
 ## **Wiki Home**
 * [Home](https://github.com/fedele7008/MNIST_DNN/wiki)
