@@ -73,7 +73,7 @@ MNIST_DNN/ (Project root)
 ``` 
 > **`dev/` folder is listed in `.gitignore` by default. This is local developing environments folder, NEVER push `dev/` to git repository.**
 
-> We can learn more about how python packages are structured in [How to set up python packages](#).
+> We can learn more about how python packages are structured in [How to set up python packages](https://github.com/fedele7008/MNIST_DNN/wiki/How-to-set-up-Python-Packages).
 
 ## Developing phase
 We will first complete MNIST_DNN package since MNIST_DNN_API is dependent on it. Then we will implement MNIST_DNN_API for opening API server. Then finally, we can create front-end Web-Application for users.
