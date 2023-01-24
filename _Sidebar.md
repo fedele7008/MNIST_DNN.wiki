@@ -2,6 +2,8 @@
 * [Home](https://github.com/fedele7008/MNIST_DNN/wiki)
 * [Contacts](https://github.com/fedele7008/MNIST_DNN/wiki/Contacts)
 
+***
+
 **Developer Instruction**
 * [Project Structure](#)
 * [Installation guide for Developers](#)
@@ -9,6 +11,8 @@
     * [Git forks and pull requests](#)
     * [Project initial setup](#)
 * [Distribution guide for Maintainers](#)
+
+***
 
 **Project Archive**
 * [How to set up python packages](#)
