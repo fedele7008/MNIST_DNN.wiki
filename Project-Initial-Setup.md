@@ -72,4 +72,4 @@ While these virtual environments are activated, we can import our packages in py
 
 **To deactivate the virtual environment, run `deactivate`.**
 
-_Note that our `mnist_dnn` package is an executable module. While `mnist-dnn-venv` is activated, run `python -m mnist_dnn` to run the python script in `packages/dnn/src/mnist_dnn/__main__.py`.
+_Note that our `mnist_dnn` package is an executable module. While `mnist-dnn-venv` is activated, run `python -m mnist_dnn` to run the python script in `packages/dnn/src/mnist_dnn/__main__.py`._
