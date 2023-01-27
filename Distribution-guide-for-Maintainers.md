@@ -71,4 +71,4 @@ _*Once you run the commands above, script will automatically detect the current 
 
 _*Once you run the commands above, script will automatically detect the current package version and prompt user to enter new package version. Please follow the instruction printed on the console.*_
 
-> Run `source upload.sh -help` for more usages
+> Run `source upload.sh -windows -help` for more usages
