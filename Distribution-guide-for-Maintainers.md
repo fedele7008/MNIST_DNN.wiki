@@ -54,20 +54,20 @@ Before you upload anything, you must setup the upload access token from John Yoo
 Now that upload excess is granted, you can easily upload new version of package to `PyPI` or `PyPI`.
 
 ## For MacOS users to deploy new package
-Run `source upload.sh -api -test` to upload `mnnist-dnn-api` package to `Test PyPI`.
-Run `source upload.sh -api -release` to upload `mnist-dnn-api` package to `PyPI`.
-Run `source upload.sh -dnn -test` to upload `mnnist-dnn` package to `Test PyPI`.
-Run `source upload.sh -dnn -release` to upload `mnist-dnn` package to `PyPI`.
+* Run `source upload.sh -api -test` to upload `mnnist-dnn-api` package to `Test PyPI`.
+* Run `source upload.sh -api -release` to upload `mnist-dnn-api` package to `PyPI`.
+* Run `source upload.sh -dnn -test` to upload `mnnist-dnn` package to `Test PyPI`.
+* Run `source upload.sh -dnn -release` to upload `mnist-dnn` package to `PyPI`.
 
 _*Once you run the commands above, script will automatically detect the current package version and prompt user to enter new package version. Please follow the instruction printed on the console.*_
 
 > Run `source upload.sh -help` for more usages
 
 ## For Windows users to deploy new package
-Run `source upload.sh -windows -api -test` to upload `mnnist-dnn-api` package to `Test PyPI`.
-Run `source upload.sh -windows -api -release` to upload `mnist-dnn-api` package to `PyPI`.
-Run `source upload.sh -windows -dnn -test` to upload `mnnist-dnn` package to `Test PyPI`.
-Run `source upload.sh -windows -dnn -release` to upload `mnist-dnn` package to `PyPI`.
+* Run `source upload.sh -windows -api -test` to upload `mnnist-dnn-api` package to `Test PyPI`.
+* Run `source upload.sh -windows -api -release` to upload `mnist-dnn-api` package to `PyPI`.
+* Run `source upload.sh -windows -dnn -test` to upload `mnnist-dnn` package to `Test PyPI`.
+* Run `source upload.sh -windows -dnn -release` to upload `mnist-dnn` package to `PyPI`.
 
 _*Once you run the commands above, script will automatically detect the current package version and prompt user to enter new package version. Please follow the instruction printed on the console.*_
 
