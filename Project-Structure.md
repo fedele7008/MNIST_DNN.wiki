@@ -45,8 +45,8 @@ MNIST_DNN/ (Project root)
 |   ├── api/ (Package root)                      [MNIST_DNN_API] Package root directory
 |   |   ├── src/                                 [MNIST_DNN_API] Package source codes
 |   |   |   └── mnist_dnn_api/                   
-|   |   ├── tests/                               [MNIST_DNN_API] Unit tests
-|   |   ├── LICENSE                              [MNIST_DNN_API] Package specific license: MIT
+|   |   ├── tests/                               [MNIST_DNN_API] Tests
+|   |   ├── LICENSE                              [MNIST_DNN_API] Package-specific license: MIT
 |   |   ├── MANIFEST.in                          [MNIST_DNN_API] Non-python package includes
 |   |   ├── README.md                            [MNIST_DNN_API] Package specific README.md
 |   |   ├── pyproject.toml                       [MNIST_DNN_API] Build dependencies
@@ -56,8 +56,8 @@ MNIST_DNN/ (Project root)
 |   └── dnn/ (Package root)                      [MNIST_DNN] Package root directory
 |       ├── src/                                 [MNIST_DNN] Package source codes
 |       |   └── mnist_dnn/
-|       ├── tests/                               [MNIST_DNN] Unit tests
-|       ├── LICENSE                              [MNIST_DNN] Package specific license: MIT
+|       ├── tests/                               [MNIST_DNN] Tests
+|       ├── LICENSE                              [MNIST_DNN] Package-specific license: MIT
 |       ├── MANIFEST.in                          [MNIST_DNN] Non-python package includes
 |       ├── README.md                            [MNIST_DNN] Package specific README.md
 |       ├── pyproject.toml                       [MNIST_DNN] Build dependencies
